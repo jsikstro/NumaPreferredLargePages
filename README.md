@@ -1,5 +1,5 @@
 
-# Short POC that numa_set_preferred works to fault in large pages
+# Short POC that numa_set_preferred works for faulting in large pages 
 
 ```bash
 $ gcc -lnuma main.c
